@@ -1,0 +1,117 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.step {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+h2 {
+    font-size: 1.2em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.upload-area {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 40px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.upload-area:hover {
+    background-color: #f9f9f9;
+    border-color: #aaa;
+}
+
+.upload-area p {
+    margin: 0;
+    color: #777;
+}
+
+#image-upload {
+    display: none;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+textarea::placeholder {
+    color: #aaa;
+}
+
+#animate-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+#animate-btn:hover {
+    background-color: #0056b3;
+}
+
+#output-area {
+    margin-top: 30px;
+}
+
+#video-player {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+#download-btn {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+#download-btn:hover {
+    background-color: #218838;
+}
+
+.hidden {
+    display: none;
+}

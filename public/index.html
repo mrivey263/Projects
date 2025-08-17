@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo to Motion Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Photo to Motion Studio</h1>
+        <div class="step">
+            <h2>Step 1: Upload Image</h2>
+            <div class="upload-area">
+                <p>Upload Your Starting Image (JPG or PNG)</p>
+                <input type="file" id="image-upload" accept="image/jpeg, image/png">
+            </div>
+        </div>
+        <div class="step">
+            <h2>Step 2: Describe Animation</h2>
+            <textarea id="animation-instructions" placeholder="Describe how you want to animate the image. For example: 'Make the waterfall move and add a subtle mist effect,' or 'Slowly zoom in on the person's face and make them blink.'"></textarea>
+        </div>
+        <button id="animate-btn">Animate Image</button>
+        <div id="output-area" class="hidden">
+            <video id="video-player" controls></video>
+            <a id="download-btn" href="#" download="animated_video.mp4">Download Video</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
